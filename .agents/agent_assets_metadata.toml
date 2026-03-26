@@ -1,0 +1,38 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "RD_-BMqUMXZtkbeVri4vG"
+uri = "file://screenshots/slide-1-cover.jpg"
+type = "image"
+title = "شريحة 1 – الغلاف"
+
+[[outputs]]
+id = "g3u4nwNHSqIx4sswL0AaT"
+uri = "file://screenshots/slide-2-chatgpt.jpg"
+type = "image"
+title = "شريحة 2 – ChatGPT"
+
+[[outputs]]
+id = "P1qucvz1U5Hf-7WyOFAFZ"
+uri = "file://screenshots/slide-3-midjourney.jpg"
+type = "image"
+title = "شريحة 3 – Midjourney"
+
+[[outputs]]
+id = "q2uv0ONwWAD2NA6x-9MPR"
+uri = "file://screenshots/slide-4-claude.jpg"
+type = "image"
+title = "شريحة 4 – Claude"
+
+[[outputs]]
+id = "oDixfUZQiOFe2_u4lpbvC"
+uri = "file://screenshots/slide-5-copilot.jpg"
+type = "image"
+title = "شريحة 5 – GitHub Copilot"
+
+[[outputs]]
+id = "2lzhOzXspe4LJ89mxJ9-C"
+uri = "file://screenshots/slide-6-gemini.jpg"
+type = "image"
+title = "شريحة 6 – Gemini"
