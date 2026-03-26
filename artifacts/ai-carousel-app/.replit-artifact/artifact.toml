@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "أفضل أدوات الذكاء الاصطناعي"
+version = "1.0.0"
+id = "artifacts/ai-carousel-app"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18672
+
+[services.development]
+run = "pnpm --filter @workspace/ai-carousel-app run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ai-carousel-app", "run", "build" ]
+publicDir = "artifacts/ai-carousel-app/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18672"
+BASE_PATH = "/"
